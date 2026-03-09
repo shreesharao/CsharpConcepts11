@@ -24,3 +24,5 @@ Covering Csharp11 concepts.
 #### Enhanced scope for nameof operator
 ### Topic11
 #### Improved method group conversion to delegate
+### Topic12
+#### ref fields and scoped ref
